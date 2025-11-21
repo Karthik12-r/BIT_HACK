@@ -212,13 +212,17 @@ const UserDashboard = () => {
                   )}
 
                   <div className="flex gap-2">
-                    <Button variant="outline" size="sm">
-                      <MessageSquare className="w-4 h-4 mr-2" />
-                      Chat
-                    </Button>
-                    <Button variant="outline" size="sm">
-                      View Details
-                    </Button>
+                    <Link to="/chat">
+                      <Button variant="outline" size="sm">
+                        <MessageSquare className="w-4 h-4 mr-2" />
+                        Chat
+                      </Button>
+                    </Link>
+                    <Link to="/milestone-workflow">
+                      <Button variant="outline" size="sm">
+                        View Details
+                      </Button>
+                    </Link>
                   </div>
                 </CardContent>
               </Card>
